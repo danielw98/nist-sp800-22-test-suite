@@ -25,7 +25,7 @@ function Field({ label, text }: { label: string; text: string }) {
 
 function curlSnippet(def: TestDef): string {
   return [
-    `curl -s https://prng-nist-tests.student-dev.ro/api/run/${def.id} \\`,
+    `curl -s https://prng-nist-tests.danielwagner.ro/api/run/${def.id} \\`,
     `  -H 'Content-Type: application/json' \\`,
     `  -d '{"bits":"1100100100001111110110101010001000100001011010001100001000110100110001001100011001100010100010111000"}'`,
   ].join("\n");

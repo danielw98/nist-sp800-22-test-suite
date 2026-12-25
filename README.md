@@ -6,7 +6,7 @@ test, section 2.6, studied in depth: its mathematics, a reference-faithful
 implementation, Monte-Carlo simulations under the null hypothesis, and the
 well-documented controversy around the test in the academic literature.
 
-**Live demo:** https://prng-nist-tests.student-dev.ro
+**Live demo:** https://prng-nist-tests.danielwagner.ro
 (interactive test runner, sequence explorer, and a public JSON API)
 
 ## Highlights
@@ -124,8 +124,8 @@ lists the registered tests.
 ## Web app and public API
 
 A Next.js 15 (App Router) app whose API routes spawn the real C++ binaries on the
-server. Live at https://prng-nist-tests.student-dev.ro; the API is documented at
-[`/api-docs`](https://prng-nist-tests.student-dev.ro/api-docs).
+server. Live at https://prng-nist-tests.danielwagner.ro; the API is documented at
+[`/api-docs`](https://prng-nist-tests.danielwagner.ro/api-docs).
 
 ```bash
 cd web && pnpm install && pnpm dev    # local -> http://localhost:3000

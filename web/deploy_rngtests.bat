@@ -1,11 +1,11 @@
 @echo off
-REM Deploy the rngtests web app to the VPS (prng-nist-tests.student-dev.ro, studlab stack).
+REM Deploy the rngtests web app to the VPS (prng-nist-tests.danielwagner.ro, studlab stack).
 REM Mirrors the king-shell / workbench deploy pattern (cwRsync + ssh + compose).
 REM
 REM Run from rngtests\web\ :  deploy_rngtests.bat        (web-only; skips docs regen)
 REM                           deploy_rngtests.bat docs   (also regenerates figures + referat)
 REM One-time on the server (before the first deploy):
-REM   docker exec studlab-certbot certbot certonly --webroot -w /var/www/certbot -d prng-nist-tests.student-dev.ro
+REM   docker exec studlab-certbot certbot certonly --webroot -w /var/www/certbot -d prng-nist-tests.danielwagner.ro
 
 setlocal
 set SSH_KEY=%USERPROFILE%\.ssh\student_dev_key
@@ -62,7 +62,7 @@ REM build cache would evict the cached layers of the other services.
 ssh -n %SSH_OPTS% %SERVER% "cd %REMOTE%/web && docker compose up -d --build"
 ssh -n %SSH_OPTS% %SERVER% "docker exec studlab-nginx nginx -t && docker exec studlab-nginx nginx -s reload"
 
-echo Done. https://prng-nist-tests.student-dev.ro
+echo Done. https://prng-nist-tests.danielwagner.ro
 goto :eof
 
 :fail

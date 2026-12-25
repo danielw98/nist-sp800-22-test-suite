@@ -40,7 +40,7 @@ export default function ApiDocsPage() {
         <p className="text-muted mt-1 max-w-3xl">
           API JSON pentru suita NIST SP 800-22. Toate cele 15 teste folosesc același
           contract, testul fiind selectat prin slug-ul din cale. Adresa de bază:{" "}
-          <span className="font-mono">https://prng-nist-tests.student-dev.ro/api</span> (local:{" "}
+          <span className="font-mono">https://prng-nist-tests.danielwagner.ro/api</span> (local:{" "}
           <span className="font-mono">http://localhost:3000/api</span>).
         </p>
       </div>
@@ -94,7 +94,7 @@ export default function ApiDocsPage() {
   "stats": { "S_n": -16, "s_obs": 1.6 }
 }`}</Code>
         <p className="text-sm font-medium">Exemplu</p>
-        <Code>{`curl -s https://prng-nist-tests.student-dev.ro/api/run/monobit \\
+        <Code>{`curl -s https://prng-nist-tests.danielwagner.ro/api/run/monobit \\
   -H 'Content-Type: application/json' \\
   -d '{"bits":"1100100100..."}'`}</Code>
         <p className="text-xs text-muted">
@@ -147,7 +147,7 @@ export default function ApiDocsPage() {
           O felie mărginită dintr-un fișier NIST (max 65536 biți). Doar fișiere din lista
           permisă: data.e, data.pi, data.sqrt2, data.sqrt3, data.sha1, bits_nist_example.txt.
         </p>
-        <Code>{`curl -s 'https://prng-nist-tests.student-dev.ro/api/sequence?file=data.pi&offset=0&len=256'`}</Code>
+        <Code>{`curl -s 'https://prng-nist-tests.danielwagner.ro/api/sequence?file=data.pi&offset=0&len=256'`}</Code>
       </Endpoint>
 
       <Endpoint method="GET" path="/api/health">

@@ -94,7 +94,7 @@ Detaliat in `docs/TESTING.md`. Pe scurt, testat in limbajul codului testat:
 
 ## Deploy
 
-prng-nist-tests.student-dev.ro, Docker pe VPS, container `rngtests-web` pe reteaua
+prng-nist-tests.danielwagner.ro, Docker pe VPS, container `rngtests-web` pe reteaua
 externa `studlab_net`, in spatele nginx-ului partajat `studlab-nginx`. Deploy din
 `web/`: `deploy_rngtests.bat`. Vezi `web/Dockerfile` (context = parinte),
 `web/docker-compose.yml`, `web/nginx/prng-nist-tests.conf`. Nicio constructie Docker

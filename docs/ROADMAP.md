@@ -2,7 +2,7 @@
 
 ## Ce este (și ce vrem să fie) site-ul
 
-`prng-nist-tests.student-dev.ro` are trei roluri:
+`prng-nist-tests.danielwagner.ro` are trei roluri:
 
 1. **Prezentare** pentru materie - referatul despre testul spectral (DFT).
 2. **Tool interactiv** cu API public utilizabil - rulezi orice test pe orice secvență.

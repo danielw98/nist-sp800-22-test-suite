@@ -40,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-border text-sm text-muted">
           <div className="max-w-[88rem] mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between">
             <span>Testul Spectral DFT - NIST SP 800-22, secțiunea 2.6</span>
-            <span className="font-mono">prng-nist-tests.student-dev.ro</span>
+            <span className="font-mono">prng-nist-tests.danielwagner.ro</span>
           </div>
         </footer>
       </body>

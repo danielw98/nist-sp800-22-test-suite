@@ -3,7 +3,7 @@
 API JSON pentru testele de aleatorism NIST SP 800-22. Endpoint-urile ruleaza
 binarele C++ reale (`nist_test` / `nist_assess`) pe server.
 
-- Baza productie: `https://prng-nist-tests.student-dev.ro/api`
+- Baza productie: `https://prng-nist-tests.danielwagner.ro/api`
 - Baza local: `http://localhost:3000/api`
 - Tip continut: `application/json`
 
@@ -95,7 +95,7 @@ teste sunt implementate), `429` (`rate_limited`), `500` (`binary_failed`, `run_e
 Exemplu:
 
 ```bash
-curl -s https://prng-nist-tests.student-dev.ro/api/run/monobit \
+curl -s https://prng-nist-tests.danielwagner.ro/api/run/monobit \
   -H 'Content-Type: application/json' \
   -d '{"bits":"1100100100001111110110101010001000100001011010001100001000110100110001001100011001100010100010111000"}'
 ```
