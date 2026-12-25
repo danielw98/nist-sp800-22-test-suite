@@ -9,7 +9,7 @@ services:
     container_name: rngtests-web
     restart: unless-stopped
     # DFT at the MAX_BITS cap (8,000,000) peaks ~1.0 GB RSS; 2g leaves headroom
-    # for the Node server. VPS-B has the capacity.
+    # for the Node server. The VPS has the capacity.
     mem_limit: 2g
     expose:
       - "3000"

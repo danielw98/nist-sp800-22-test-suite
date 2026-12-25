@@ -1,5 +1,5 @@
 @echo off
-REM Deploy the rngtests web app to VPS-B (prng-nist-tests.student-dev.ro, studlab stack).
+REM Deploy the rngtests web app to the VPS (prng-nist-tests.student-dev.ro, studlab stack).
 REM Mirrors the king-shell / workbench deploy pattern (cwRsync + ssh + compose).
 REM
 REM Run from rngtests\web\ :  deploy_rngtests.bat        (web-only; skips docs regen)
@@ -57,8 +57,8 @@ scp %SSH_OPTS% nginx\prng-nist-tests.conf %SERVER%:/home/admin/data/studlab/ngin
 
 REM --- 3. Build + start the container, reload nginx ---
 echo [5/5] docker compose up + nginx reload ...
-REM No global "docker builder prune" here: VPS-B is a shared host (~30 student
-REM projects) and pruning all build cache would evict their cached layers.
+REM No global "docker builder prune" here: the VPS is a shared host and pruning all
+REM build cache would evict the cached layers of the other services.
 ssh -n %SSH_OPTS% %SERVER% "cd %REMOTE%/web && docker compose up -d --build"
 ssh -n %SSH_OPTS% %SERVER% "docker exec studlab-nginx nginx -t && docker exec studlab-nginx nginx -s reload"
 
